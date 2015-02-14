@@ -1,1 +1,1 @@
-API examples
+[API examples](API)
